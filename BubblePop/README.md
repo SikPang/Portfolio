@@ -1,1 +1,91 @@
 # Bubble Pop! Puzzle Game Legend
+
+<img width="20%" alt="icon" src="https://github.com/user-attachments/assets/d6982be2-3bc3-4fe3-8b28-db759a684490" />
+
+버블 슈팅 모바일 퍼즐 게임 (2024. 11 ~ 현재)
+
+> Unity, C# / iOS, Android
+
+> 라이브 서비스
+
+<br/>
+
+## Drop Bubbles
+
+![drop1](https://github.com/user-attachments/assets/dd792dfa-2ff9-4d85-9b8d-77cc23fcb4e6) ![drop2](https://github.com/user-attachments/assets/0d6ebded-68a9-4dcb-83f4-330995a10431)
+
+<br/>
+
+## Ready Boosters
+
+![readyboosters](https://github.com/user-attachments/assets/d854485a-f026-4c3e-924b-b9358c2d9076)
+
+<br/>
+
+## Rewards Claim
+
+![reward1](https://github.com/user-attachments/assets/1c5d7fae-f450-43b0-b8c5-fb2a60be425f)
+![reward2](https://github.com/user-attachments/assets/833923d3-b7ee-4eb8-bb9c-61b2bedd8932)
+
+![reward3](https://github.com/user-attachments/assets/4ea44e61-000b-4094-8645-b583e5565f37)
+![reward4](https://github.com/user-attachments/assets/8f4b81d2-335f-4634-8430-b46602005bce)
+
+<br/>
+
+## Sequential Pop
+
+![delay1](https://github.com/user-attachments/assets/17f5e7b2-5719-4341-b672-46a99a0be4fb)
+![delay2](https://github.com/user-attachments/assets/8397dbf1-f541-4ed7-9588-0334dab83978)
+![delay3](https://github.com/user-attachments/assets/c11fdbfa-b416-4136-88ee-0187769dafcd)
+
+
+<br/>
+
+## Object - Lava
+
+<br/>
+
+## Object - Lucky Pouch
+
+<br/>
+
+## Obejct - Arrow
+
+![arrow](https://github.com/user-attachments/assets/079b051f-42af-4d9e-9513-d1df3bb41a37)
+
+<br/>
+
+## Object - Lightining
+
+![lightning](https://github.com/user-attachments/assets/86f6bd53-7ecb-4b77-add2-157a3b194904)
+
+<br/>
+
+## Object - Rainbow
+
+![rainbow](https://github.com/user-attachments/assets/8bad8f4b-3882-41b4-a25d-3986db2495ea)
+
+<br/>
+
+## Super Booster UI
+
+<img width="30%" alt="superbooster1" src="https://github.com/user-attachments/assets/fa762a54-800a-4a68-b2bb-81c7dde4da27" />
+
+![superbooster2](https://github.com/user-attachments/assets/7345a6f9-b828-4a74-b662-25892eaf33d0)
+![superbooster3](https://github.com/user-attachments/assets/967b4c39-2140-4ca9-bafa-66f19b22813d)
+
+<br/>
+
+## Dynamic Spawning - Spark Object
+
+<img width="30%" alt="spark3" src="https://github.com/user-attachments/assets/dc162100-c814-47dc-b28a-cae9a4331194" />
+<img width="30%" alt="spark2" src="https://github.com/user-attachments/assets/592843dc-ae06-46e9-95c1-a93be3c9bd97" />
+<img width="30%" alt="spark1" src="https://github.com/user-attachments/assets/ae69b432-4e0c-4f2d-b7c2-3b47e730f41a" />
+
+<br/>
+
+## Event Red Dot System
+
+<img width="30%" alt="reddot1" src="https://github.com/user-attachments/assets/3f71abbc-9e1f-4b5a-8a44-48ae2e70e2b6" />
+
+<img width="30%" alt="reddot2" src="https://github.com/user-attachments/assets/256c4458-8b79-4baf-8ffc-73de1ece4a88" />

@@ -14,44 +14,26 @@
 
 ![drop1](https://github.com/user-attachments/assets/dd792dfa-2ff9-4d85-9b8d-77cc23fcb4e6) ![drop2](https://github.com/user-attachments/assets/0d6ebded-68a9-4dcb-83f4-330995a10431)
 
-<br/>
-
-## Ready Boosters
-
-![readyboosters](https://github.com/user-attachments/assets/d854485a-f026-4c3e-924b-b9358c2d9076)
-
-<br/>
-
-## Rewards Claim
-
-![reward1](https://github.com/user-attachments/assets/1c5d7fae-f450-43b0-b8c5-fb2a60be425f)
-![reward2](https://github.com/user-attachments/assets/833923d3-b7ee-4eb8-bb9c-61b2bedd8932)
-
-![reward3](https://github.com/user-attachments/assets/4ea44e61-000b-4094-8645-b583e5565f37)
-![reward4](https://github.com/user-attachments/assets/8f4b81d2-335f-4634-8430-b46602005bce)
-
-<br/>
-
-## Sequential Pop
-
-![delay1](https://github.com/user-attachments/assets/17f5e7b2-5719-4341-b672-46a99a0be4fb)
-![delay2](https://github.com/user-attachments/assets/8397dbf1-f541-4ed7-9588-0334dab83978)
-![delay3](https://github.com/user-attachments/assets/c11fdbfa-b416-4136-88ee-0187769dafcd)
-
-
-<br/>
-
-## Object - Lava
-
-<br/>
-
-## Object - Lucky Pouch
 
 <br/>
 
 ## Obejct - Arrow
 
 ![arrow](https://github.com/user-attachments/assets/079b051f-42af-4d9e-9513-d1df3bb41a37)
+
+<br/>
+
+## Object - Lucky Pouch
+
+![lucky](https://github.com/user-attachments/assets/b5f706c7-73ce-4719-b498-be66f658a7e7)
+
+
+<br/>
+
+## Object - Lava
+
+![lava](https://github.com/user-attachments/assets/b86ee2c8-e1f8-4580-8b63-b8a0c39c8cb7)
+
 
 <br/>
 
@@ -65,7 +47,28 @@
 
 ![rainbow](https://github.com/user-attachments/assets/8bad8f4b-3882-41b4-a25d-3986db2495ea)
 
+
 <br/>
+
+## Ready Boosters
+
+![readyboosters](https://github.com/user-attachments/assets/d854485a-f026-4c3e-924b-b9358c2d9076)
+
+<br/>
+
+## Rewards Claim
+
+![reward1](https://github.com/user-attachments/assets/1c5d7fae-f450-43b0-b8c5-fb2a60be425f)
+![reward2](https://github.com/user-attachments/assets/833923d3-b7ee-4eb8-bb9c-61b2bedd8932)
+![reward4](https://github.com/user-attachments/assets/8f4b81d2-335f-4634-8430-b46602005bce)
+
+<br/>
+
+## Sequential Pop
+
+![delay1](https://github.com/user-attachments/assets/17f5e7b2-5719-4341-b672-46a99a0be4fb)
+![delay2](https://github.com/user-attachments/assets/8397dbf1-f541-4ed7-9588-0334dab83978)
+![delay3](https://github.com/user-attachments/assets/c11fdbfa-b416-4136-88ee-0187769dafcd)
 
 ## Super Booster UI
 

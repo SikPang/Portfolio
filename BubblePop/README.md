@@ -70,6 +70,8 @@
 ![delay2](https://github.com/user-attachments/assets/8397dbf1-f541-4ed7-9588-0334dab83978)
 ![delay3](https://github.com/user-attachments/assets/c11fdbfa-b416-4136-88ee-0187769dafcd)
 
+<br/>
+
 ## Super Booster UI
 
 <img width="30%" alt="superbooster1" src="https://github.com/user-attachments/assets/fa762a54-800a-4a68-b2bb-81c7dde4da27" />
@@ -92,3 +94,12 @@
 <img width="30%" alt="reddot1" src="https://github.com/user-attachments/assets/3f71abbc-9e1f-4b5a-8a44-48ae2e70e2b6" />
 
 <img width="30%" alt="reddot2" src="https://github.com/user-attachments/assets/256c4458-8b79-4baf-8ffc-73de1ece4a88" />
+
+<br/>
+
+## Treasure Hunt
+
+<img width="30%" alt="스크린샷 2025-08-31 오후 2 11 33" src="https://github.com/user-attachments/assets/5c5ea2c5-1549-4f56-b530-125ef5b6288f" />
+<img width="30%" alt="스크린샷 2025-08-31 오후 2 12 44" src="https://github.com/user-attachments/assets/2f8767ce-feba-4c70-8d70-deff72d8e392" />
+<img width="30%" alt="스크린샷 2025-08-31 오후 2 13 30" src="https://github.com/user-attachments/assets/5140fba8-da42-44d6-9a56-aae1ee370155" /> 
+

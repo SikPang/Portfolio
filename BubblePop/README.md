@@ -19,7 +19,7 @@
 
 
 ### Leaderboard Popup
-![cl12](https://github.com/user-attachments/assets/2091d2b9-d6c1-4a44-b76f-bfd0229021f0)
+![c116](https://github.com/user-attachments/assets/da8e05ad-bb47-460b-9b89-221ae63a9d73)
 <img width="292" height="635" alt="cl3" src="https://github.com/user-attachments/assets/00bd6539-aa63-4e54-b6b3-ff86233e28e2" />
 
 
@@ -38,40 +38,46 @@
 
 <br/>
 
-## Drop Bubbles
+## Bubble Drop Animation
 
 ![drop1](https://github.com/user-attachments/assets/dd792dfa-2ff9-4d85-9b8d-77cc23fcb4e6) ![drop2](https://github.com/user-attachments/assets/0d6ebded-68a9-4dcb-83f4-330995a10431)
+
+<br/>
+
+## In-game Obejct - Mystery Hat
+
+![mh11](https://github.com/user-attachments/assets/02b2bcba-9c3d-4bef-a956-3e5434546518)
 
 
 <br/>
 
-## Obejct - Arrow
+## In-game Obejct - Arrow
 
 ![arrow](https://github.com/user-attachments/assets/079b051f-42af-4d9e-9513-d1df3bb41a37)
 
 <br/>
 
-## Object - Lucky Pouch
+## In-game Object - Lucky Pouch
 
 ![lucky](https://github.com/user-attachments/assets/b5f706c7-73ce-4719-b498-be66f658a7e7)
 
 
 <br/>
 
-## Object - Lava
+## In-game Object - Lava
 
 ![lava](https://github.com/user-attachments/assets/b86ee2c8-e1f8-4580-8b63-b8a0c39c8cb7)
 
 
 <br/>
 
-## Object - Lightining
+## In-game Object - Lightining
 
 ![lightning](https://github.com/user-attachments/assets/86f6bd53-7ecb-4b77-add2-157a3b194904)
 
 <br/>
 
-## Object - Rainbow
+## In-game Object - Rainbow
 
 ![rainbow](https://github.com/user-attachments/assets/8bad8f4b-3882-41b4-a25d-3986db2495ea)
 

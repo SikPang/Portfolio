@@ -10,6 +10,34 @@
 
 <br/>
 
+## Champions League
+
+### Event Beginning (Scene & Animation)
+![cl11](https://github.com/user-attachments/assets/3635bb6e-645c-461e-9fcc-8474639fa5c9)
+<img width="292" height="635" alt="cl1" src="https://github.com/user-attachments/assets/3828305d-c020-49f2-8ad4-cd36ffbbd33b" />
+<img width="292" height="635" alt="cl2" src="https://github.com/user-attachments/assets/c5c2d209-5108-48c6-96ff-3b8c923cfcd6" />
+
+
+### Leaderboard Popup
+![cl12](https://github.com/user-attachments/assets/2091d2b9-d6c1-4a44-b76f-bfd0229021f0)
+<img width="292" height="635" alt="cl3" src="https://github.com/user-attachments/assets/00bd6539-aa63-4e54-b6b3-ff86233e28e2" />
+
+
+### Collection Event
+![cl13](https://github.com/user-attachments/assets/bd622493-f327-4ed2-ac27-618c2dfb543d)
+<img width="292" height="635" alt="cl4" src="https://github.com/user-attachments/assets/fb66ad09-0e2e-4259-b9ef-1eb433bb9354" />
+
+### Event Ending
+
+
+### Scene Transition
+![cl14](https://github.com/user-attachments/assets/59cf8fa3-6aff-4b20-b0aa-1660f222e9d3)
+<img width="292" height="635" alt="cl5" src="https://github.com/user-attachments/assets/cd60aa7a-b847-4595-baed-7ff6879d0df4" />
+
+
+
+<br/>
+
 ## Drop Bubbles
 
 ![drop1](https://github.com/user-attachments/assets/dd792dfa-2ff9-4d85-9b8d-77cc23fcb4e6) ![drop2](https://github.com/user-attachments/assets/0d6ebded-68a9-4dcb-83f4-330995a10431)

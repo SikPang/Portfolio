@@ -28,6 +28,8 @@
 <img width="292" height="635" alt="cl4" src="https://github.com/user-attachments/assets/fb66ad09-0e2e-4259-b9ef-1eb433bb9354" />
 
 ### Event Ending
+![long](https://github.com/user-attachments/assets/9903f198-563c-4145-a7fa-02e90e707e6f)
+<img width="292" height="635" alt="end" src="https://github.com/user-attachments/assets/f1c77446-fa52-49a9-b7ef-ecabe8935400" />
 
 
 ### Scene Transition

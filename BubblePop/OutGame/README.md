@@ -1,12 +1,4 @@
-# Bubble Pop! Puzzle Game Legend
-
-<img width="20%" alt="icon" src="https://github.com/user-attachments/assets/d6982be2-3bc3-4fe3-8b28-db759a684490" />
-
-버블 슈팅 모바일 퍼즐 게임 (2024. 11 ~ 현재)
-
-> Unity, C# / iOS, Android
-
-> 라이브 서비스
+# Bubble Pop! Puzzle Game Legend - 아웃게임 포트폴리오
 
 <br/>
 
@@ -35,60 +27,6 @@
 ### Scene Transition
 ![cl14](https://github.com/user-attachments/assets/59cf8fa3-6aff-4b20-b0aa-1660f222e9d3)
 <img width="292" height="635" alt="cl5" src="https://github.com/user-attachments/assets/cd60aa7a-b847-4595-baed-7ff6879d0df4" />
-
-
-
-<br/>
-
-## Bubble Drop Animation
-
-![drop1](https://github.com/user-attachments/assets/dd792dfa-2ff9-4d85-9b8d-77cc23fcb4e6) ![drop2](https://github.com/user-attachments/assets/0d6ebded-68a9-4dcb-83f4-330995a10431)
-
-<br/>
-
-## In-game Obejct - Mystery Hat
-
-![mh11](https://github.com/user-attachments/assets/02b2bcba-9c3d-4bef-a956-3e5434546518)
-
-
-<br/>
-
-## In-game Obejct - Arrow
-
-![arrow](https://github.com/user-attachments/assets/079b051f-42af-4d9e-9513-d1df3bb41a37)
-
-<br/>
-
-## In-game Object - Lucky Pouch
-
-![lucky](https://github.com/user-attachments/assets/b5f706c7-73ce-4719-b498-be66f658a7e7)
-
-
-<br/>
-
-## In-game Object - Lava
-
-![lava](https://github.com/user-attachments/assets/b86ee2c8-e1f8-4580-8b63-b8a0c39c8cb7)
-
-
-<br/>
-
-## In-game Object - Lightining
-
-![lightning](https://github.com/user-attachments/assets/86f6bd53-7ecb-4b77-add2-157a3b194904)
-
-<br/>
-
-## In-game Object - Rainbow
-
-![rainbow](https://github.com/user-attachments/assets/8bad8f4b-3882-41b4-a25d-3986db2495ea)
-
-
-<br/>
-
-## Ready Boosters
-
-![readyboosters](https://github.com/user-attachments/assets/d854485a-f026-4c3e-924b-b9358c2d9076)
 
 <br/>
 
@@ -130,28 +68,12 @@
 
 <br/>
 
-## Sequential Pop
-
-![delay1](https://github.com/user-attachments/assets/17f5e7b2-5719-4341-b672-46a99a0be4fb)
-![delay2](https://github.com/user-attachments/assets/8397dbf1-f541-4ed7-9588-0334dab83978)
-![delay3](https://github.com/user-attachments/assets/c11fdbfa-b416-4136-88ee-0187769dafcd)
-
-<br/>
-
 ## Super Booster UI
 
 <img width="30%" alt="superbooster1" src="https://github.com/user-attachments/assets/fa762a54-800a-4a68-b2bb-81c7dde4da27" />
 
 ![superbooster2](https://github.com/user-attachments/assets/7345a6f9-b828-4a74-b662-25892eaf33d0)
 ![superbooster3](https://github.com/user-attachments/assets/967b4c39-2140-4ca9-bafa-66f19b22813d)
-
-<br/>
-
-## Dynamic Spawning - Spark Object
-
-<img width="30%" alt="spark3" src="https://github.com/user-attachments/assets/dc162100-c814-47dc-b28a-cae9a4331194" />
-<img width="30%" alt="spark2" src="https://github.com/user-attachments/assets/592843dc-ae06-46e9-95c1-a93be3c9bd97" />
-<img width="30%" alt="spark1" src="https://github.com/user-attachments/assets/ae69b432-4e0c-4f2d-b7c2-3b47e730f41a" />
 
 <br/>
 

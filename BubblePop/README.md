@@ -10,6 +10,9 @@
 
 <br/>
 
+- [인게임]([url](https://github.com/SikPang/Portfolio/blob/main/BubblePop/InGame/README.md))
+- [아웃게임]([url](https://github.com/SikPang/Portfolio/blob/main/BubblePop/OutGame/README.md))
+
 ## Champions League
 
 ### Event Beginning (Scene & Animation)

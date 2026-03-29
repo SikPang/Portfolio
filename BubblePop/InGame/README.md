@@ -10,8 +10,7 @@
 
 ## Obejct - Mystery Hat
 
-![mh11](https://github.com/user-attachments/assets/02b2bcba-9c3d-4bef-a956-3e5434546518)
-
+![mysteryhat](https://github.com/user-attachments/assets/67fc9287-3ecf-4ba5-bc18-ab76e238f71e)
 
 <br/>
 
@@ -23,15 +22,13 @@
 
 ## Object - Lucky Pouch
 
-![lucky](https://github.com/user-attachments/assets/b5f706c7-73ce-4719-b498-be66f658a7e7)
-
+![luckypouch](https://github.com/user-attachments/assets/244ab11b-12a0-4f24-bf10-f2e95b72c3e1)
 
 <br/>
 
 ## Object - Lava
 
-![lava](https://github.com/user-attachments/assets/b86ee2c8-e1f8-4580-8b63-b8a0c39c8cb7)
-
+![lava](https://github.com/user-attachments/assets/cc2e56cc-ee46-4ed4-a35e-5d28316805be)
 
 <br/>
 

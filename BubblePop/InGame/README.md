@@ -1,4 +1,6 @@
-# Bubble Pop! Puzzle Game Legend - 인게임
+# Bubble Pop! Puzzle Game Legend
+
+인게임 포트폴리오
 
 <br/>
 

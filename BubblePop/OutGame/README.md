@@ -65,16 +65,6 @@
 ![doubletag1](https://github.com/user-attachments/assets/be8a3861-9342-4bf7-a347-068fc6773b00)
 ![doubletag2](https://github.com/user-attachments/assets/20b28097-5a37-44ca-a993-611ade25edfb)
 
-
-<br/>
-
-## Super Booster UI
-
-<img width="30%" alt="superbooster1" src="https://github.com/user-attachments/assets/fa762a54-800a-4a68-b2bb-81c7dde4da27" />
-
-![superbooster2](https://github.com/user-attachments/assets/7345a6f9-b828-4a74-b662-25892eaf33d0)
-![superbooster3](https://github.com/user-attachments/assets/967b4c39-2140-4ca9-bafa-66f19b22813d)
-
 <br/>
 
 ## Event Red Dot System

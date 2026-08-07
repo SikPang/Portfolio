@@ -1,4 +1,4 @@
-# Bubble Pop! Puzzle Game Legend - 아웃게임 포트폴리오
+# Bubble Pop! Puzzle Game Legend - 아웃게임 개발
 
 <br/>
 

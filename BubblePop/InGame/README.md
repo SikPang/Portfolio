@@ -45,9 +45,19 @@
 
 <br/>
 
+## Camera Shaking
+
+<img width="400" height="600" alt="KakaoTalk_20260807_130031471-ezgif com-resize" src="https://github.com/user-attachments/assets/a5ad4b0e-fb61-422b-8d41-31f4545e4576" />
+<img width="400" height="600" alt="KakaoTalk_20260807_130034131-ezgif com-resize (1)" src="https://github.com/user-attachments/assets/ea18c824-3277-4a65-b53c-feaf239ab247" />
+
+
+<br/>
+<br/>
+
 ## Ready Boosters Appearance
 
 ![readyboosters](https://github.com/user-attachments/assets/d854485a-f026-4c3e-924b-b9358c2d9076)
+
 
 <br/>
 

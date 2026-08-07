@@ -8,6 +8,10 @@
 
 > 라이브 서비스 (신규 컨텐츠 / 서버 컨텐츠 / 폴리싱 / 유지 보수)
 
-### [ [인게임 개발 스크린샷 및 GIF](https://github.com/SikPang/Portfolio/blob/main/BubblePop/InGame/README.md) ]
+<br/>
 
-### [ [아웃게임 개발 스크린샷 및 GIF](https://github.com/SikPang/Portfolio/blob/main/BubblePop/OutGame/README.md) ]
+## 개발 스크린샷 및 GIF
+
+### [ [인게임 링크](https://github.com/SikPang/Portfolio/blob/main/BubblePop/InGame/README.md) ]
+
+### [ [아웃게임 링크](https://github.com/SikPang/Portfolio/blob/main/BubblePop/OutGame/README.md) ]

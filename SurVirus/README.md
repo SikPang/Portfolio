@@ -171,21 +171,17 @@ stateDiagram-v2
 - 플레이어의 성장에 따라 전투의 긴장감이 떨어지지 않도록 설계
 
 ```mermaid
-%%{init: {"flowchart": {"padding": 5, "rankSpacing": 30, "nodeSpacing": 25}}}%%
 flowchart TD
     A[적 1명 처치] --> B[60초간 처치 수 추적]
-    B --> C{5명 이상<br/>처치?}
-    C -->|Yes| D{난이도 상승<br/>가능?}
+    B --> C{5명 이상 처치?}
+    C -->|Yes| D{난이도 상승 가능?}
     C -->|시간 초과| G[난이도 유지]
     D -->|Yes| E[난이도 1 증가]
     D -->|No| G
-    E --> F[적 체력 +50 / 공격력 +5]
+    E --> F[적 체력 +50</br>/공격력 +5]
     F --> H[처치 수 및 추적 상태 초기화]
     G --> H
     H --> A
-
-    style C font-size:12px
-    style D font-size:12px
 ```
 
 #### 기술적 구현

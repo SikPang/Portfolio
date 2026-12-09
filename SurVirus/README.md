@@ -30,7 +30,7 @@
 | 각성 | 커피 섭취 시 이동속도 증가 및 스태미너 소모량 감소 |
 | 진통 | 진통제 섭취 시 추가 보호막 20 생성 |
 
-<img width="80%" src="https://github.com/user-attachments/assets/5482907c-86d4-4855-95bb-1050865ca26c" />
+<img width="70%" src="https://github.com/user-attachments/assets/5482907c-86d4-4855-95bb-1050865ca26c" />
 
 <img src="https://user-images.githubusercontent.com/87380790/176413988-ac4343d3-2297-40a3-b379-4bb568273f94.gif" width="80%">
 

@@ -30,7 +30,23 @@
 | 각성 | 커피 섭취 시 이동속도 증가 및 스태미너 소모량 감소 |
 | 진통 | 진통제 섭취 시 추가 보호막 20 생성 |
 
-<img width="70%" src="https://github.com/user-attachments/assets/5482907c-86d4-4855-95bb-1050865ca26c" />
+```mermaid
+flowchart TD
+    A["Rain Wave<br/>바이러스 비 노출"] --> B["오염 상태"]
+    B --> C["음식 및 음료 섭취"]
+    B --> D["소독용 알코올 사용"]
+    C -->|50% 확률| E["감염 및 상태 악화"]
+    D -->|오염 해제| F["오염 상태 해소"]
+
+    classDef environment fill:#dbeafe,stroke:#2563eb,color:#1e40af
+    classDef debuff fill:#fee2e2,stroke:#dc2626,color:#991b1b
+    classDef recovery fill:#dcfce7,stroke:#16a34a,color:#166534
+
+    class A environment
+    class B,E debuff
+    class F recovery
+```
+
 
 <img src="https://user-images.githubusercontent.com/87380790/176413988-ac4343d3-2297-40a3-b379-4bb568273f94.gif" width="80%">
 
@@ -114,6 +130,25 @@
 - 돌진, 근접 공격, 총기 공격 등 적별 전투 패턴 제공
 - 일부 적의 체력 감소에 따른 슈퍼아머 및 공격 패턴 변화
 - 적 종류에 따라 대응 방식과 전투 전략이 달라지도록 구성
+
+```mermaid
+stateDiagram-v2
+    [*] --> Idle
+
+    Idle --> Chase : 플레이어 탐지
+    Idle --> Attack : 공격 범위 내 탐지
+    Chase --> Attack : 공격 조건 충족
+    Attack --> Chase : 추격 재개
+    Chase --> Return : 추격 범위 초과
+    Attack --> Return : 복귀 조건 충족
+    Return --> Idle : 복귀 완료
+
+    state Idle as "대기 (Idle)"
+    state Chase as "추격 (Chase)"
+    state Attack as "공격 (Attack)"
+    state Return as "복귀 (Return)"
+```
+
 <img src="https://user-images.githubusercontent.com/87380790/176473318-ef6374d0-96e9-4649-ac59-1e989e9f915a.gif" width="80%">
 <img src="https://user-images.githubusercontent.com/87380790/176473329-f004e516-1fd1-4efc-90b2-932c9b4f42bc.gif" width="80%">
 <img src="https://user-images.githubusercontent.com/87380790/176473341-9dbbe58d-a002-4fa6-883a-b20f0af99bdf.gif" width="80%">
@@ -135,6 +170,20 @@
 - 일정 시간 내 적을 다수 처치하면 난이도 상승
 - 난이도 상승에 따라 적의 체력과 공격력 증가
 - 플레이어의 성장에 따라 전투의 긴장감이 떨어지지 않도록 설계
+
+```mermaid
+flowchart TD
+    A[적 1명 처치] --> B[60초간 처치 수 추적]
+    B --> C{5명 이상 처치?}
+    C -->|Yes| D{난이도 상승 가능?}
+    C -->|시간 초과| G[난이도 유지]
+    D -->|Yes| E[난이도 1 증가]
+    D -->|No| G
+    E --> F[적 체력 +50 / 공격력 +5]
+    F --> H[처치 수 및 추적 상태 초기화]
+    G --> H
+    H --> A
+```
 
 #### 기술적 구현
 - `Coroutine`을 활용한 적 처치 수 및 경과 시간 추적

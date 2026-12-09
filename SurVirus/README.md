@@ -133,8 +133,12 @@ flowchart TD
 
 ```mermaid
 stateDiagram-v2
-    [*] --> Idle
+    state "대기 (Idle)" as Idle
+    state "추격 (Chase)" as Chase
+    state "공격 (Attack)" as Attack
+    state "복귀 (Return)" as Return
 
+    [*] --> Idle
     Idle --> Chase : 플레이어 탐지
     Idle --> Attack : 공격 범위 내 탐지
     Chase --> Attack : 공격 조건 충족
@@ -142,11 +146,6 @@ stateDiagram-v2
     Chase --> Return : 추격 범위 초과
     Attack --> Return : 복귀 조건 충족
     Return --> Idle : 복귀 완료
-
-    state Idle as "대기 (Idle)"
-    state Chase as "추격 (Chase)"
-    state Attack as "공격 (Attack)"
-    state Return as "복귀 (Return)"
 ```
 
 <img src="https://user-images.githubusercontent.com/87380790/176473318-ef6374d0-96e9-4649-ac59-1e989e9f915a.gif" width="80%">
